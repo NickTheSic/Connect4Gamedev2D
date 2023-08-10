@@ -1,0 +1,49 @@
+{
+   "frames" : [
+      {
+         "filename" : "Board",
+         "frame" : {
+            "h" : 128,
+            "w" : 128,
+            "x" : 0,
+            "y" : 0
+         }
+      },
+      {
+         "filename" : "Green",
+         "frame" : {
+            "h" : 128,
+            "w" : 128,
+            "x" : 128,
+            "y" : 0
+         }
+      },
+      {
+         "filename" : "Red",
+         "frame" : {
+            "h" : 128,
+            "w" : 128,
+            "x" : 0,
+            "y" : 128
+         }
+      },
+      {
+         "filename" : "GreenArrow",
+         "frame" : {
+            "h" : 50,
+            "w" : 64,
+            "x" : 128,
+            "y" : 128
+         }
+      },
+      {
+         "filename" : "RedArrow",
+         "frame" : {
+            "h" : 50,
+            "w" : 64,
+            "x" : 128,
+            "y" : 178
+         }
+      }
+   ]
+}
